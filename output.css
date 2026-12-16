@@ -192,6 +192,9 @@
   }
 }
 @layer utilities {
+  .visible {
+    visibility: visible;
+  }
   .fixed {
     position: fixed;
   }
@@ -219,14 +222,29 @@
   .flex {
     display: flex;
   }
+  .table {
+    display: table;
+  }
   .h-48 {
     height: calc(var(--spacing) * 48);
+  }
+  .h-64 {
+    height: calc(var(--spacing) * 64);
+  }
+  .h-100 {
+    height: calc(var(--spacing) * 100);
   }
   .h-full {
     height: 100%;
   }
   .w-full {
     width: 100%;
+  }
+  .border-collapse {
+    border-collapse: collapse;
+  }
+  .resize {
+    resize: both;
   }
   .flex-col {
     flex-direction: column;
@@ -268,6 +286,15 @@
   .border-white {
     border-color: var(--color-white);
   }
+  .bg-\[center_25\] {
+    background-color: center 25;
+  }
+  .bg-\[center_\] {
+    background-color: center ;
+  }
+  .bg-black {
+    background-color: var(--color-black);
+  }
   .bg-black\/50 {
     background-color: color-mix(in srgb, #000 50%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -304,6 +331,9 @@
   .bg-\[url\(\'\.\/images\/monument\.jpg\'\)\] {
     background-image: url('./images/monument.jpg');
   }
+  .bg-\[url\(\'\.\/images\/monument_1\.jpg\'\)\] {
+    background-image: url('./images/monument_1.jpg');
+  }
   .bg-\[url\(\'\.\/images\/parc\.jpg\'\)\] {
     background-image: url('./images/parc.jpg');
   }
@@ -316,14 +346,29 @@
   .bg-cover {
     background-size: cover;
   }
+  .bg-\[center\] {
+    background-position: center;
+  }
+  .bg-\[center_20\%\] {
+    background-position: center 20%;
+  }
+  .bg-\[center_25\%\] {
+    background-position: center 25%;
+  }
   .bg-center {
     background-position: center;
+  }
+  .bg-top {
+    background-position: top;
   }
   .p-3 {
     padding: calc(var(--spacing) * 3);
   }
   .p-4 {
     padding: calc(var(--spacing) * 4);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
   }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
@@ -333,6 +378,9 @@
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
+  }
+  .py-0 {
+    padding-block: 0px;
   }
   .py-0\.5 {
     padding-block: calc(var(--spacing) * 0.5);
@@ -416,6 +464,13 @@
   .text-white {
     color: var(--color-white);
   }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
+  }
   @media (hover: hover) {
     .hover\:bg-emerald-700:hover {
       background-color: var(--color-emerald-700);
@@ -451,6 +506,18 @@
     .md\:mt-0 {
       margin-top: 0px;
     }
+    .md\:h-96 {
+      height: calc(var(--spacing) * 96);
+    }
+    .md\:h-100 {
+      height: calc(var(--spacing) * 100);
+    }
+    .md\:h-110 {
+      height: calc(var(--spacing) * 110);
+    }
+    .md\:h-120 {
+      height: calc(var(--spacing) * 120);
+    }
     .md\:flex-row {
       flex-direction: row;
     }
@@ -484,6 +551,12 @@
     .lg\:w-1\/4 {
       width: calc(1 / 4 * 100%);
     }
+    .lg\:w-2\/3 {
+      width: calc(2 / 3 * 100%);
+    }
+    .lg\:flex-row {
+      flex-direction: row;
+    }
     .lg\:px-24 {
       padding-inline: calc(var(--spacing) * 24);
     }
@@ -504,11 +577,17 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-border-style: solid;
       --tw-font-weight: initial;
+      --tw-outline-style: solid;
     }
   }
 }
