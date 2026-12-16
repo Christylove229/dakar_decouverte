@@ -310,6 +310,9 @@
   .bg-\[url\(\'\.\/images\/lac\.jpg\'\)\] {
     background-image: url('./images/lac.jpg');
   }
+  .bg-\[url\(\'\.\/images\/lac_1\.jpg\'\)\] {
+    background-image: url('./images/lac_1.jpg');
+  }
   .bg-\[url\(\'\.\/images\/monument\.jpg\'\)\] {
     background-image: url('./images/monument.jpg');
   }
