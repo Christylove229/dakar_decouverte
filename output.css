@@ -222,6 +222,9 @@
   .flex {
     display: flex;
   }
+  .table {
+    display: table;
+  }
   .h-48 {
     height: calc(var(--spacing) * 48);
   }
@@ -233,6 +236,12 @@
   }
   .w-full {
     width: 100%;
+  }
+  .border-collapse {
+    border-collapse: collapse;
+  }
+  .resize {
+    resize: both;
   }
   .flex-col {
     flex-direction: column;
@@ -273,6 +282,9 @@
   }
   .border-white {
     border-color: var(--color-white);
+  }
+  .bg-black {
+    background-color: var(--color-black);
   }
   .bg-black\/50 {
     background-color: color-mix(in srgb, #000 50%, transparent);
@@ -325,6 +337,9 @@
   .bg-\[url\(\'\.\/images\/phare\.jpg\'\)\] {
     background-image: url('./images/phare.jpg');
   }
+  .bg-\[url\(\'\.\/images\/phare_1\.jpg\'\)\] {
+    background-image: url('./images/phare_1.jpg');
+  }
   .bg-\[url\(\'\.\/images\/souvenir\.jpg\'\)\] {
     background-image: url('./images/souvenir.jpg');
   }
@@ -355,6 +370,9 @@
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
   }
+  .py-0 {
+    padding-block: 0px;
+  }
   .py-0\.5 {
     padding-block: calc(var(--spacing) * 0.5);
   }
@@ -378,6 +396,9 @@
   }
   .py-24 {
     padding-block: calc(var(--spacing) * 24);
+  }
+  .py-80 {
+    padding-block: calc(var(--spacing) * 80);
   }
   .pt-4 {
     padding-top: calc(var(--spacing) * 4);
@@ -437,6 +458,13 @@
   .text-white {
     color: var(--color-white);
   }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
+  }
   @media (hover: hover) {
     .hover\:bg-emerald-700:hover {
       background-color: var(--color-emerald-700);
@@ -478,6 +506,9 @@
     .md\:h-110 {
       height: calc(var(--spacing) * 110);
     }
+    .md\:h-120 {
+      height: calc(var(--spacing) * 120);
+    }
     .md\:flex-row {
       flex-direction: row;
     }
@@ -486,6 +517,9 @@
     }
     .md\:px-24 {
       padding-inline: calc(var(--spacing) * 24);
+    }
+    .md\:px-80 {
+      padding-inline: calc(var(--spacing) * 80);
     }
     .md\:text-3xl {
       font-size: var(--text-3xl);
@@ -537,11 +571,17 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-border-style: solid;
       --tw-font-weight: initial;
+      --tw-outline-style: solid;
     }
   }
 }
