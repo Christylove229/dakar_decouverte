@@ -38,12 +38,17 @@ dans la région de Dakar.
 
 ## Page du Phare des mamelles
 
-![Phare des mamelles](./images/captures/Phare.png)
+![Phare des mamelles : phare_mamelles.html](./images/captures/Phare.png)
 
 ## Page de la place de souvenir
 
-![Place de souvenir](./images/captures/souvenir.png)
+![Place de souvenir : place_souvenir.html](./images/captures/souvenir.png)
 
 ## Page du Parc HANN
 
-![Parc HANN](./images/captures/parc.png)
+![Parc HANN : parc_hann.html](./images/captures/parc.png)
+
+## Page de proposition de lieu
+
+![Proposition de lieu : proposer_lieu.html](./images/captures/proposer.png)
+
