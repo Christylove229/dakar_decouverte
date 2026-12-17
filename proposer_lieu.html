@@ -31,6 +31,106 @@
       </nav>
     </header>
 
+    <main class="pt-20">
+      <section class="text-center px-4 md:px-24 lg:px-64 py-12">
+        <h1 class="text-3xl md:text-4xl font-bold text-emerald-700">
+          Proposer un lieu
+        </h1>
+        <p class="mt-4 text-black">
+          Vous connaissez un endroit à découvrir dans la région de Dakar ?
+          Remplissez le formulaire ci-dessous pour le proposer.
+        </p>
+      </section>
+
+      <section class="px-4 lg:px-24 pb-16">
+        <div class="max-w-2xl mx-auto bg-white border border-gray-200 rounded-lg p-6 md:p-8">
+          <form>
+            <label for="nom" class="block font-bold">Nom du lieu</label>
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              required
+              placeholder="Ex : Monument de la Renaissance africaine"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 mt-2 focus:border-emerald-600"
+            />
+
+            <label for="categorie" class="block font-bold mt-6">Catégorie</label>
+            <select
+              id="categorie"
+              name="categorie"
+              required
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 mt-2 bg-white focus:border-emerald-600"
+            >
+              <option value="">Choisir une catégorie</option>
+              <option value="culture">Culture</option>
+              <option value="patrimoine">Patrimoine</option>
+              <option value="nature">Nature</option>
+              <option value="loisirs">Loisirs</option>
+              <option value="restauration">Restauration</option>
+              <option value="autre">Autre</option>
+            </select>
+
+            <label for="zone" class="block font-bold mt-6">Adresse ou zone</label>
+            <input
+              type="text"
+              id="zone"
+              name="zone"
+              required
+              placeholder="Ex : Ouakam"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 mt-2 focus:border-emerald-600"
+            />
+
+            <label for="description" class="block font-bold mt-6">Description</label>
+            <textarea
+              id="description"
+              name="description"
+              required
+              placeholder="Présentez ce lieu en quelques phrases"
+              class="w-full h-40 border border-gray-300 rounded-lg px-3 py-2 mt-2 focus:border-emerald-600"
+            ></textarea>
+
+            <label for="image" class="block font-bold mt-6">
+              Adresse de l'image
+              <span class="font-normal text-slate-500">(facultatif)</span>
+            </label>
+            <input
+              type="url"
+              id="image"
+              name="image"
+              placeholder="https://exemple.com/image.jpg"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 mt-2 focus:border-emerald-600"
+            />
+
+            <label for="horaires" class="block font-bold mt-6">
+              Horaires ou indication à leur sujet
+            </label>
+            <textarea
+              id="horaires"
+              name="horaires"
+              placeholder="Ex : Ouvert tous les jours, horaires à vérifier"
+              class="w-full h-24 border border-gray-300 rounded-lg px-3 py-2 mt-2 focus:border-emerald-600"
+            ></textarea>
+
+            <div class="flex flex-col sm:flex-row justify-center mt-8">
+              <button
+                type="submit"
+                class="bg-emerald-700 text-white font-bold rounded-lg px-6 py-3 m-2 hover:bg-emerald-800"
+              >
+                Proposer le lieu
+              </button>
+              <a
+                href="les_lieux.html"
+                class="text-center border border-gray-300 font-bold rounded-lg px-6 py-3 m-2 hover:bg-gray-100"
+              >
+                Annuler
+              </a>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
     <footer class="bg-slate-900 text-slate-300 text-center px-4 py-10">
       <p class="text-xl font-bold text-white">Dakar Découverte</p>
       <p class="mt-2">Découvrez Dakar, un lieu à la fois.</p>
