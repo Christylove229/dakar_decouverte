@@ -23,3 +23,27 @@ dans la région de Dakar.
 ## Liste des lieux
 
 ![Découvrir les lieux : les_lieux.html](./images/captures/les_lieux.png)
+
+## Page du Monument de la Renaissance africaine
+
+![Monument de la Renaissance africaine : monument.html](./images/captures/monument.png)
+
+## Page de l'Île de Gorée
+
+![Île de Gorée : goree.html](./images/captures/goree.png)
+
+## Page du Lac Rose
+
+![Lac Rose : lac_rose.html](./images/captures/lac.png)
+
+## Page du Phare des mamelles
+
+![Phare des mamelles](./images/captures/Phare.png)
+
+## Page de la place de souvenir
+
+![Place de souvenir](./images/captures/souvenir.png)
+
+## Page du Parc HANN
+
+![Parc HANN](./images/captures/parc.png)

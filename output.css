@@ -334,6 +334,9 @@
   .bg-\[url\(\'\.\/images\/parc\.jpg\'\)\] {
     background-image: url('./images/parc.jpg');
   }
+  .bg-\[url\(\'\.\/images\/parc_1\.jpg\'\)\] {
+    background-image: url('./images/parc_1.jpg');
+  }
   .bg-\[url\(\'\.\/images\/phare\.jpg\'\)\] {
     background-image: url('./images/phare.jpg');
   }
@@ -342,9 +345,6 @@
   }
   .bg-\[url\(\'\.\/images\/souvenir\.jpg\'\)\] {
     background-image: url('./images/souvenir.jpg');
-  }
-  .bg-\[url\(\'\.\/images\/souvenir_\.jpg\'\)\] {
-    background-image: url('./images/souvenir_.jpg');
   }
   .bg-\[url\(\'\.\/images\/souvenir_1\.jpg\'\)\] {
     background-image: url('./images/souvenir_1.jpg');
